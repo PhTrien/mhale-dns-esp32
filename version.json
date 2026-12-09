@@ -1,5 +1,0 @@
-{
-  "version": "2.0.0",
-  "url": "https://your-r2-domain-or-github-raw/mhale-adblocker-s3-v2.0.0-ota.bin",
-  "notes": "Bản phát hành đầu tiên MHALE DNS ESP32-S3 (N16R8): 400k+ tên miền PSRAM, đổi WiFi trực tiếp, chặn ứng dụng, quản lý thiết bị LAN và OTA online."
-}
