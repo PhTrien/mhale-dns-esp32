@@ -62,12 +62,3 @@
 | Xanh lá | Đang hoạt động và bảo vệ DNS bình thường |
 | Vàng cam | Đang tạm dừng lọc hoặc đang cập nhật danh sách chặn |
 
----
-
-## Nhật ký thay đổi (`v2.0.2`)
-
-- Chuyển nguồn cập nhật OTA sang repo `PhTrien/adblocker_s3` và hiển thị trực tiếp **Release Notes**.
-- Thêm **Lịch tự động khởi động lại ESP** theo giờ và ngày trong tuần.
-- Đổi tên mục thành **Cài đặt mạng** và hỗ trợ đổi **DNS Upstream** trực tiếp không cần kết nối lại WiFi.
-- Thêm chuyển đổi ngôn ngữ **Tiếng Việt / English (VI / EN)** và chuyển nút **Đăng xuất** xuống góc dưới bên trái.
-- Bổ sung khóa mật khẩu Web UI, Sao lưu/Khôi phục cấu hình JSON, tùy chọn chặn đúng subdomain, nút xóa nhanh từng tên miền thủ công và tối ưu chuyển đổi DNS upstream.
